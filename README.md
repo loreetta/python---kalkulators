@@ -7,7 +7,15 @@ Vienkāršs, bet jaudīgs darbvirsmas kalkulators, kas izstrādāts, izmantojot 
 - **Kļūdu apstrāde:** Programma neizslēdzas pie dalīšanas ar nulli vai nepareizas sintakses.
 - **Intuitīvs dizains:** Režģa izkārtojums, kas pielāgots lietotāja ērtībām.
 
-#  Uzstādīšana un palaišana
+Uzstādīšana
 
-1. **Klonējiet krātuvi:**
+1. Pārliecinieties, ka jūsu datorā ir instalēts **Python 3**.
+2. Lejupielādējiet šo projektu (ZIP vai `git clone`).
+3. Atveriet termināli un palaidiet:
    ```bash
+   python main.py
+   
+   Specifikācija
+- **Valoda:** Python
+- **Bibliotēka:** Tkinter (iebūvētā)
+- **Arhitektūra:**Event-driven loģika
